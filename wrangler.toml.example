@@ -1,0 +1,9 @@
+name = "qiuqiu-checkin"
+compatibility_date = "2025-05-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "qiuqiu-db"
+# 部署前运行 `npx wrangler d1 create qiuqiu-db`，将返回的 database_id 填到下面：
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

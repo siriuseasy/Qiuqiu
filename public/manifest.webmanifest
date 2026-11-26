@@ -1,0 +1,14 @@
+{
+  "name": "打卡喂球球 · 全家宠物养成",
+  "short_name": "打卡喂球球",
+  "description": "全家一起打卡喂养小仓鼠球球，解锁 142 项全 3D 图鉴与每日 3D 盲盒伙伴",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF7ED",
+  "theme_color": "#FFF7ED",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

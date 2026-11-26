@@ -1,0 +1,17 @@
+{
+  "name": "qiuqiu-checkin-cloudflare",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "打卡喂球球 · 全家双人实时同步版（Cloudflare Pages + Functions + D1 SQLite + ESP32 预留接口）",
+  "scripts": {
+    "dev": "wrangler pages dev public --d1=DB=qiuqiu-db --compatibility-date=2025-05-01 --port=8788",
+    "db:init:local": "wrangler d1 execute qiuqiu-db --local --file=./migrations/0001_init.sql",
+    "db:init:remote": "wrangler d1 execute qiuqiu-db --remote --file=./migrations/0001_init.sql",
+    "deploy": "wrangler pages deploy public --project-name=qiuqiu-checkin",
+    "test": "node --test tests/engine.test.mjs tests/api.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^3.109.0"
+  }
+}
